@@ -14,4 +14,5 @@ return (new PhpCsFixer\Config())
         '@Symfony' => true,
     ])
     ->setFinder($finder)
+    ->setUnsupportedPhpVersionAllowed(true)
 ;
