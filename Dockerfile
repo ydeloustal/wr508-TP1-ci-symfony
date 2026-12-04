@@ -7,7 +7,7 @@
 #  laquelle on ajoute Composer — rien de plus.
 # ============================================================================
 
-FROM php:8.4-cli
+FROM php:8.6-cli
 
 RUN docker-php-ext-install pdo_mysql \
     && apt-get update \

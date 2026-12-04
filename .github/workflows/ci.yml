@@ -12,10 +12,10 @@ jobs:
       - name: Récupérer le code
         uses: actions/checkout@v4
 
-      - name: Installer PHP 8.4
+      - name: Installer PHP 8.6
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.4'
+          php-version: '8.6'
           extensions: ctype, iconv
 
       - name: Installer les dépendances
@@ -46,10 +46,10 @@ jobs:
       - name: Récupérer le code
         uses: actions/checkout@v4
 
-      - name: Installer PHP 8.4
+      - name: Installer PHP 8.6
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.4'
+          php-version: '8.6'
           extensions: ctype, iconv
 
       - name: Installer Node.js 22

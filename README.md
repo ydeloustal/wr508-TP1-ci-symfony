@@ -24,7 +24,7 @@ On construit une **suite de vérifications** pour le code, **couche par couche**
 
 | Fichier / dossier | Rôle |
 |---|---|
-| `Dockerfile` + `docker-compose.yml` | l'environnement de travail : PHP 8.4 CLI + Composer |
+| `Dockerfile` + `docker-compose.yml` | l'environnement de travail : PHP 8.6 CLI + Composer |
 | `composer.json` / `composer.lock` | les dépendances du projet (et les outils de dev) |
 | `src/Entity/` | les objets du domaine : `Product`, `Cart`, `Customer` |
 | `src/Service/` | la logique métier : `PriceCalculator` (remises + frais), `InventoryService` (stock), `InputSanitizer` (sécurité des saisies) |
