@@ -12,7 +12,7 @@ final class WelcomeController
     /**
      * @return array<string, string>
      */
-    #[Route('/welcome', name: 'app_welcome')]
+    #[Route('/', name: 'app_welcome')]
     #[Template('welcome/index.html.twig')]
     public function __invoke(): array
     {

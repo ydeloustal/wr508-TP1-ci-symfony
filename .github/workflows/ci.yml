@@ -115,7 +115,7 @@ jobs:
           php -S 127.0.0.1:8000 -t "$RUNNER_TEMP/smoke/public" > /dev/null 2>&1 &
           server_pid=$!
           sleep 1
-          code=$(curl --silent --output /dev/null --write-out "%{http_code}" http://127.0.0.1:8000/welcome)
+          code=$(curl --silent --output /dev/null --write-out "%{http_code}" http://127.0.0.1:8000/)
           kill "$server_pid"
           test "$code" = "200"
 
@@ -171,6 +171,6 @@ jobs:
         env:
           SSH_HOST: ${{ secrets.SSH_HOST }}
         run: |
-          code=$(curl --silent --output /dev/null --write-out "%{http_code}" "http://${SSH_HOST}/welcome")
+          code=$(curl --silent --output /dev/null --write-out "%{http_code}" "http://${SSH_HOST}/")
           test "$code" = "200"
   
