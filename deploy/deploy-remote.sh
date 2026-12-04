@@ -19,7 +19,7 @@ rm -f "$ARCHIVE"
 # Les journaux sont partagés entre les releases pour conserver l'historique.
 ln -sfn "$BASE/shared/var/log" "$RELEASES/$RELEASE_ID/var/log"
 
-export APP_SECRET="$(sed -n 's/^env\[APP_SECRET\] *= *//p' /etc/php/8.4/fpm/pool.d/wr508d.conf)"
+export APP_SECRET="$(sed -n 's/^env\[APP_SECRET\] *= *//p' /etc/php/8.6/fpm/pool.d/wr508d.conf)"
 
 cd "$RELEASES/$RELEASE_ID"
 composer install --no-dev --optimize-autoloader --no-interaction --no-progress
@@ -29,7 +29,7 @@ php bin/console cache:warmup --env=prod
 # Bascule atomique de la release active.
 ln -sfn "$RELEASES/$RELEASE_ID" "$BASE/current"
 
-sudo systemctl reload php8.4-fpm
+sudo systemctl reload php8.6-fpm
 
 # Élagage : conserver les trois dernières releases, sans toucher à la release active.
 CURRENT="$(readlink -f "$BASE/current")"

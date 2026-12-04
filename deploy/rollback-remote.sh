@@ -21,5 +21,5 @@ if [ -z "$PREVIOUS" ]; then
 fi
 
 ln -sfn "$PREVIOUS" "$BASE/current"
-sudo systemctl reload php8.4-fpm
+sudo systemctl reload php8.6-fpm
 echo "Retour à la release $(basename "$PREVIOUS")"
