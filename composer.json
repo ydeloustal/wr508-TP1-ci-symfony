@@ -9,13 +9,13 @@
         "ext-iconv": "*",
         "symfony/console": "8.1.*",
         "symfony/dotenv": "8.1.*",
-        "symfony/flex": "^2",
+        "symfony/flex": "^2.12",
         "symfony/framework-bundle": "8.1.*",
-        "symfony/reprise": "^1.3",
+        "symfony/reprise": "^1.5.1",
         "symfony/runtime": "8.1.*",
         "symfony/twig-bundle": "8.1.*",
         "symfony/yaml": "8.1.*",
-        "twig/twig": "^3.28"
+        "twig/twig": "^3.31.1"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "3.*",
